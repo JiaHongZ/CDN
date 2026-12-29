@@ -1,4 +1,15 @@
 # CDN
+
+## Research discovery and citation
+
+Compositional Denoising Network (CDN) studies image-information and self-similarity priors for image denoising; this repository includes training, evaluation and pretrained model instructions.
+
+**Research topics:** image denoising; self-similarity; compositional neural networks; SIDD; DND.
+
+- [Author's publication index](https://jiahongz.github.io/research-papers.html)
+- [Google Scholar author profile](https://scholar.google.com/citations?user=U70GGSgAAAAJ&hl=en)
+
+For academic use, please cite the original paper named above. Follow the journal or conference record for the official citation metadata; this README does not claim that linked datasets or model files are hosted on GitHub.
 This code is a implement of the paper "Considering Image Information and Self-similarity: A Compositional Denoising Network". 
 
 Datasets:
