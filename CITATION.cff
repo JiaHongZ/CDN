@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If using this code for published research, please cite the associated scholarly publication."
+type: software
+title: "CDN research implementation"
+repository-code: "https://github.com/JiaHongZ/CDN"
+preferred-citation:
+  type: article
+  title: "Considering Image Information and Self-Similarity: A Compositional Denoising Network"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiahong"
+    - family-names: "Zhu"
+      given-names: "Yonggui"
+    - family-names: "Yu"
+      given-names: "Wenshu"
+    - family-names: "Ma"
+      given-names: "Jingning"
+  year: 2023
+  journal: "Sensors"
+  doi: "10.3390/s23135915"
+  url: "https://doi.org/10.3390/s23135915"
